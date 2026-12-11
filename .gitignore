@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv*/
+.keras_cache/
+.vscode/
+
+hal_train*/
+hal_test/
+hal_raw/
+hal_candidates*/
+hal_curated*/
+
+*.keras
+*.h5
+*.log
